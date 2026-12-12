@@ -1,0 +1,20 @@
+[project]
+name = "icm-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3",
+    "langchain-anthropic>=1.9.0",
+    "langchain-aws>=1.10.3",
+    "langchain-core>=1.9.4",
+    "tzdata>=2026.6",
+]
+
+[project.scripts]
+icm-lab = "icm_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
